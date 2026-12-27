@@ -17,14 +17,14 @@ sudo mv kubectl /usr/local/bin/
 kubectl version --client
 
 # create kind config file
-cat <<EOF > kind-config.yaml
-kind: Cluster
-apiVersion: kind.x-k8s.io/v1alpha4
-nodes:
-- role: control-plane
-- role: worker
-- role: worker
-EOF
+#cat <<EOF > kind-config.yaml
+#kind: Cluster
+#apiVersion: kind.x-k8s.io/v1alpha4
+#nodes:
+#- role: control-plane
+#- role: worker
+#- role: worker
+#EOF
 
 # create kubernetes cluster
 kind create cluster --name dev-cluster --config kind-config.yaml
